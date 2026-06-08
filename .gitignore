@@ -1,0 +1,9 @@
+web/
+wp-content/
+!wp-content/plugins/
+!wp-content/plugins/partner-directory/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local
